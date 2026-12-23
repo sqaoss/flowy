@@ -18,9 +18,7 @@ Keep the PR focused — one logical change per PR is easiest to review.
 ## Checklist
 
 - [ ] Commits follow [conventional commits](https://www.conventionalcommits.org/) (enforced by commitlint).
-- [ ] `bun run check` passes (Biome lint + format).
-- [ ] `bun run typecheck` passes.
-- [ ] `bun run test` passes; new behavior has tests.
+- [ ] CI is green (lint, typecheck, tests); new behavior has tests.
 - [ ] Docs updated (`README.md`, `CONTRIBUTING.md`, `docs/API.md`, or the command reference) where relevant.
 - [ ] No secrets, API keys, or tokens committed.
 
